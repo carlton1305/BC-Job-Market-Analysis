@@ -1,0 +1,220 @@
+dates,industry,vacancy_rate
+2015-04,Accommodation and food services [72],6.8
+2015-07,Accommodation and food services [72],6.5
+2015-10,Accommodation and food services [72],4.4
+2016-01,Accommodation and food services [72],4.7
+2016-04,Accommodation and food services [72],5.7
+2016-07,Accommodation and food services [72],6.2
+2016-10,Accommodation and food services [72],4.8
+2017-01,Accommodation and food services [72],5.0
+2017-04,Accommodation and food services [72],6.4
+2017-07,Accommodation and food services [72],6.8
+2017-10,Accommodation and food services [72],6.3
+2018-01,Accommodation and food services [72],6.9
+2018-04,Accommodation and food services [72],7.6
+2018-07,Accommodation and food services [72],6.8
+2018-10,Accommodation and food services [72],5.8
+2019-01,Accommodation and food services [72],6.4
+2019-04,Accommodation and food services [72],7.6
+2019-07,Accommodation and food services [72],7.4
+2019-10,Accommodation and food services [72],5.7
+2020-01,Accommodation and food services [72],6.3
+2020-10,Accommodation and food services [72],6.2
+2021-01,Accommodation and food services [72],6.7
+2021-04,Accommodation and food services [72],9.8
+2021-07,Accommodation and food services [72],14.6
+2021-10,Accommodation and food services [72],11.3
+2022-01,Accommodation and food services [72],11.2
+2022-04,Accommodation and food services [72],12.2
+2022-07,Accommodation and food services [72],10.5
+2022-10,Accommodation and food services [72],7.5
+2023-01,Accommodation and food services [72],7.9
+2023-04,Accommodation and food services [72],8.6
+2023-07,Accommodation and food services [72],7.2
+2023-10,Accommodation and food services [72],5.6
+2024-01,Accommodation and food services [72],5.3
+2024-04,Accommodation and food services [72],7.0
+2024-07,Accommodation and food services [72],5.1
+2024-10,Accommodation and food services [72],4.5
+2025-01,Accommodation and food services [72],4.5
+2025-04,Accommodation and food services [72],6.6
+2025-07,Accommodation and food services [72],5.2
+2025-10,Accommodation and food services [72],4.1
+2026-01,Accommodation and food services [72],5.0
+2026-04,Accommodation and food services [72],6.6
+2026-07,Accommodation and food services [72],6.0
+2015-04,Construction [23],3.4
+2015-07,Construction [23],3.9
+2015-10,Construction [23],3.4
+2016-04,Construction [23],4.0
+2016-07,Construction [23],4.5
+2016-10,Construction [23],3.7
+2017-01,Construction [23],4.7
+2017-04,Construction [23],5.2
+2017-07,Construction [23],5.1
+2017-10,Construction [23],5.7
+2018-01,Construction [23],5.8
+2018-04,Construction [23],7.0
+2018-07,Construction [23],7.9
+2018-10,Construction [23],5.9
+2019-01,Construction [23],6.3
+2019-04,Construction [23],5.8
+2019-07,Construction [23],5.3
+2019-10,Construction [23],4.2
+2020-01,Construction [23],5.3
+2020-10,Construction [23],6.1
+2021-01,Construction [23],6.5
+2021-04,Construction [23],7.4
+2021-07,Construction [23],8.9
+2021-10,Construction [23],8.5
+2022-01,Construction [23],9.3
+2022-04,Construction [23],10.6
+2022-07,Construction [23],9.7
+2022-10,Construction [23],7.0
+2023-01,Construction [23],7.6
+2023-04,Construction [23],6.9
+2023-07,Construction [23],7.2
+2023-10,Construction [23],6.7
+2024-01,Construction [23],5.8
+2024-04,Construction [23],6.1
+2024-07,Construction [23],5.6
+2024-10,Construction [23],4.5
+2025-01,Construction [23],4.1
+2025-04,Construction [23],3.8
+2025-07,Construction [23],4.1
+2025-10,Construction [23],3.3
+2026-01,Construction [23],3.5
+2026-04,Construction [23],3.5
+2026-07,Construction [23],3.6
+2015-04,Health care and social assistance [62],2.2
+2015-07,Health care and social assistance [62],2.4
+2015-10,Health care and social assistance [62],2.4
+2016-01,Health care and social assistance [62],3.1
+2016-04,Health care and social assistance [62],3.6
+2016-07,Health care and social assistance [62],3.2
+2016-10,Health care and social assistance [62],2.9
+2017-01,Health care and social assistance [62],2.4
+2017-04,Health care and social assistance [62],2.9
+2017-07,Health care and social assistance [62],2.7
+2017-10,Health care and social assistance [62],2.5
+2018-01,Health care and social assistance [62],2.7
+2018-04,Health care and social assistance [62],3.0
+2018-07,Health care and social assistance [62],3.6
+2018-10,Health care and social assistance [62],2.9
+2019-01,Health care and social assistance [62],3.2
+2019-04,Health care and social assistance [62],3.5
+2019-07,Health care and social assistance [62],3.2
+2019-10,Health care and social assistance [62],3.1
+2020-01,Health care and social assistance [62],3.9
+2020-10,Health care and social assistance [62],4.8
+2021-01,Health care and social assistance [62],6.3
+2021-04,Health care and social assistance [62],5.7
+2021-07,Health care and social assistance [62],5.4
+2021-10,Health care and social assistance [62],4.8
+2022-01,Health care and social assistance [62],5.2
+2022-04,Health care and social assistance [62],5.5
+2022-07,Health care and social assistance [62],5.2
+2022-10,Health care and social assistance [62],5.3
+2023-01,Health care and social assistance [62],5.0
+2023-04,Health care and social assistance [62],5.6
+2023-07,Health care and social assistance [62],4.8
+2023-10,Health care and social assistance [62],4.4
+2024-01,Health care and social assistance [62],4.5
+2024-04,Health care and social assistance [62],4.7
+2024-07,Health care and social assistance [62],4.5
+2024-10,Health care and social assistance [62],3.9
+2025-01,Health care and social assistance [62],3.8
+2025-04,Health care and social assistance [62],3.4
+2025-07,Health care and social assistance [62],3.4
+2025-10,Health care and social assistance [62],3.5
+2026-01,Health care and social assistance [62],3.5
+2026-04,Health care and social assistance [62],3.7
+2026-07,Health care and social assistance [62],3.8
+2015-04,"Total, all industries",3.5
+2015-07,"Total, all industries",3.5
+2015-10,"Total, all industries",2.9
+2016-01,"Total, all industries",3.0
+2016-04,"Total, all industries",3.4
+2016-07,"Total, all industries",3.6
+2016-10,"Total, all industries",3.4
+2017-01,"Total, all industries",3.2
+2017-04,"Total, all industries",4.0
+2017-07,"Total, all industries",4.2
+2017-10,"Total, all industries",3.9
+2018-01,"Total, all industries",4.1
+2018-04,"Total, all industries",4.7
+2018-07,"Total, all industries",4.8
+2018-10,"Total, all industries",4.5
+2019-01,"Total, all industries",4.4
+2019-04,"Total, all industries",4.6
+2019-07,"Total, all industries",4.5
+2019-10,"Total, all industries",3.8
+2020-01,"Total, all industries",4.0
+2020-10,"Total, all industries",4.2
+2021-01,"Total, all industries",4.5
+2021-04,"Total, all industries",5.4
+2021-07,"Total, all industries",6.7
+2021-10,"Total, all industries",6.1
+2022-01,"Total, all industries",6.1
+2022-04,"Total, all industries",6.8
+2022-07,"Total, all industries",6.2
+2022-10,"Total, all industries",5.2
+2023-01,"Total, all industries",4.9
+2023-04,"Total, all industries",5.2
+2023-07,"Total, all industries",4.6
+2023-10,"Total, all industries",4.1
+2024-01,"Total, all industries",4.0
+2024-04,"Total, all industries",4.2
+2024-07,"Total, all industries",4.0
+2024-10,"Total, all industries",3.4
+2025-01,"Total, all industries",3.2
+2025-04,"Total, all industries",3.5
+2025-07,"Total, all industries",3.4
+2025-10,"Total, all industries",2.9
+2026-01,"Total, all industries",3.1
+2026-04,"Total, all industries",3.5
+2026-07,"Total, all industries",3.4
+2015-04,Transportation and warehousing [48-49],2.6
+2015-07,Transportation and warehousing [48-49],3.0
+2015-10,Transportation and warehousing [48-49],2.7
+2016-01,Transportation and warehousing [48-49],2.9
+2016-04,Transportation and warehousing [48-49],2.7
+2016-07,Transportation and warehousing [48-49],3.4
+2016-10,Transportation and warehousing [48-49],4.2
+2017-01,Transportation and warehousing [48-49],3.9
+2017-04,Transportation and warehousing [48-49],5.1
+2017-07,Transportation and warehousing [48-49],6.2
+2017-10,Transportation and warehousing [48-49],5.2
+2018-01,Transportation and warehousing [48-49],4.8
+2018-04,Transportation and warehousing [48-49],6.3
+2018-07,Transportation and warehousing [48-49],6.9
+2018-10,Transportation and warehousing [48-49],6.9
+2019-01,Transportation and warehousing [48-49],7.2
+2019-04,Transportation and warehousing [48-49],6.9
+2019-07,Transportation and warehousing [48-49],5.6
+2019-10,Transportation and warehousing [48-49],5.1
+2020-01,Transportation and warehousing [48-49],3.9
+2020-10,Transportation and warehousing [48-49],5.5
+2021-01,Transportation and warehousing [48-49],4.6
+2021-04,Transportation and warehousing [48-49],5.5
+2021-07,Transportation and warehousing [48-49],8.0
+2021-10,Transportation and warehousing [48-49],7.2
+2022-01,Transportation and warehousing [48-49],6.2
+2022-04,Transportation and warehousing [48-49],7.3
+2022-07,Transportation and warehousing [48-49],6.8
+2022-10,Transportation and warehousing [48-49],6.8
+2023-01,Transportation and warehousing [48-49],6.5
+2023-04,Transportation and warehousing [48-49],5.6
+2023-07,Transportation and warehousing [48-49],5.1
+2023-10,Transportation and warehousing [48-49],6.2
+2024-01,Transportation and warehousing [48-49],4.5
+2024-04,Transportation and warehousing [48-49],4.6
+2024-07,Transportation and warehousing [48-49],4.1
+2024-10,Transportation and warehousing [48-49],4.0
+2025-01,Transportation and warehousing [48-49],3.3
+2025-04,Transportation and warehousing [48-49],3.2
+2025-07,Transportation and warehousing [48-49],3.4
+2025-10,Transportation and warehousing [48-49],3.8
+2026-01,Transportation and warehousing [48-49],3.8
+2026-04,Transportation and warehousing [48-49],3.5
+2026-07,Transportation and warehousing [48-49],3.2
